@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM golang:1.23.1 as builder
+FROM --platform=$BUILDPLATFORM golang:1.26 as builder
 
 ARG TARGETOS TARGETARCH
 WORKDIR /workspace

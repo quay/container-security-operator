@@ -2,13 +2,13 @@ apiVersion: operators.coreos.com/v1alpha1
 kind: ClusterServiceVersion
 metadata:
   annotations:
-    olm.skipRange: ">=3.18.0 <5.0.0"
+    olm.skipRange: ">=3.18.0 <5.0.1"
     capabilities: Full Lifecycle
     categories: Security
     containerImage: quay.io/quay/container-security-operator@sha256:6eefeaee910251ba26c825746d11ae166a9781aeace5455b2766d26298911f13
     createdAt: 2020-04-13 00:00:00
     description: Identify image vulnerabilities in Kubernetes pods
-    quay-version: v5.0.0
+    quay-version: v5.0.1
     repository: https://github.com/quay/container-security-operator
     tectonic-visibility: ocs
     features.operators.openshift.io/disconnected: "false"
@@ -18,7 +18,7 @@ metadata:
     features.operators.openshift.io/token-auth-aws: "false"
     features.operators.openshift.io/token-auth-azure: "false"
     features.operators.openshift.io/token-auth-gcp: "false"
-  name: container-security-operator.v5.0.0
+  name: container-security-operator.v5.0.1
   namespace: placeholder
   labels:
     operatorframework.io/arch.amd64: supported
@@ -164,4 +164,4 @@ spec:
     matchLabels:
       alm-owner-container-security-operator: container-security-operator
       operated-by: container-security-operator
-  version: 5.0.0
+  version: 5.0.1

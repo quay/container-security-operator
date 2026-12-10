@@ -2,5 +2,5 @@
 packageName: container-security-operator
 channels:
 - name: stable-3.12
-  currentCSV: container-security-operator.3.12.24
+  currentCSV: container-security-operator.3.12.26
 defaultChannel: stable-3.12
